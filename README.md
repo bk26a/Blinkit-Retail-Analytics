@@ -87,5 +87,4 @@ The objective is to identify key business insights and support data-driven decis
 ## Author
 
 **Barath Karthikeyan | Data Analyst**
-
-**SQL | POWER BI | Business Intelligence
+**SQL | POWER BI | Business Intelligence**
